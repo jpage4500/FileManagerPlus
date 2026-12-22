@@ -88,10 +88,14 @@ same keys. ⌘= on its own and the numeric keypad's + work too.*
 |---|---|
 | Back | ⌘[ |
 | Forward | ⌘] |
-| Enclosing Folder | ⌘↑ |
+| Enclosing Folder | ⌃⌘↑ |
 | Quick Open… | ⌘/ |
 | Go to Folder… | ⇧⌘G |
 | Connect to Server… | ⌘K |
+| Storage | ⇧⌘S |
+
+*In the file list, **⌫ goes to the enclosing folder too**, and selects the folder you just left —
+so Return takes you straight back in. On Windows and Linux ⌫ is the only default for it.*
 
 *Quick Open is one field that reaches every favorite, volume, server and attached device, every
 application on the machine, and every command in the menus — without going to find which menu it's
@@ -115,8 +119,9 @@ These belong to the file list, the icon grid and the gallery filmstrip while one
 |---|---|
 | Move Up | ↑ |
 | Move Down | ↓ |
-| First Item | ⌥↑ |
-| Last Item | ⌥↓ |
+| First Item | ⌘↑ |
+| Last Item | ⌘↓ |
+| Enclosing Folder | ⌫ |
 | Page Up | ⌥⌘↑ |
 | Page Down | ⌥⌘↓ |
 | Expand Folder | → |
@@ -128,11 +133,12 @@ These belong to the file list, the icon grid and the gallery filmstrip while one
 *Hold ⇧ with any of the six movement keys to extend the selection instead of replacing it. In icon
 view, where there is no outline to disclose, ← and → step one tile sideways and ⇧← / ⇧→ extend
 the selection along the row. Home, End, Page Up and Page Down (fn+arrows on a laptop) work wherever
-a keyboard has them — on Windows and Linux, Page Up and Page Down are the default in place of ⌥⌘↑ / ⌥⌘↓.*
+a keyboard has them — on Windows and Linux, Page Up and Page Down are the default in place of ⌥⌘↑ / ⌥⌘↓.
+⌥↑ and ⌥↓ jump to the first and last item as well.*
 
 *In gallery view the filmstrip runs sideways, so the sideways keys do what the vertical ones do
 elsewhere: ← and → step one, **⇧← and ⇧→ extend the selection**, and **⌥← and ⌥→ jump to the first
-and last item** — as ⌥↑ and ⌥↓ do. ↑ and ↓ step one as well, there being no second axis.*
+and last item** — as ⌘↑ and ⌘↓ do. ↑ and ↓ step one as well, there being no second axis.*
 
 *Type any letter to jump to the next item starting with it. A space keeps typing the name — Quick
 Look takes it back once you stop, or as soon as you move the selection another way.*
